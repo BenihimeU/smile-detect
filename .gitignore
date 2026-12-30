@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local Android SDK configuration
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Generated files
+captures/
+output-metadata.json
+
+# Native build artifacts
+.externalNativeBuild/
+.cxx/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Keystores and signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Test and coverage output
+reports/
+test-results/
