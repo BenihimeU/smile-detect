@@ -34,6 +34,10 @@ output-metadata.json
 *.keystore
 keystore.properties
 
+# Release artifacts
+*.apk
+*.aab
+
 # Test and coverage output
 reports/
 test-results/
